@@ -1,0 +1,9 @@
+VEIL - terms of use
+Copyright (c) 2026 the author of VEIL
+
+You may download, install and use VEIL free of charge. All other rights are reserved.
+
+VEIL is provided "as is", without warranty of any kind. The author is not liable for any damage that comes from
+using it.
+
+Parts made by others keep their own licences, listed in THIRD_PARTY_NOTICES.txt.
