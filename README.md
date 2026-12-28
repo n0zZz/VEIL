@@ -3,6 +3,18 @@
 A calm, fast desktop for Windows: 16 themes with animated wallpapers, widgets, a dock, a notch and your own bar.
 Free, no account, no ads, nothing about you is sent anywhere. For Windows 11 and Windows 10 22H2, 64-bit.
 
+![VEIL with the Gothic theme: a lady in a cathedral before a red rose window](images/gothic.jpg)
+
+<table>
+<tr><td width="50%"><img src="images/steppe.jpg" alt="VEIL with the Steppe theme: a ger under the Milky Way"><br><b>Steppe</b></td><td width="50%"><img src="images/seraph.jpg" alt="VEIL with the Seraph theme: a dark angel under a ring of light"><br><b>Seraph</b></td></tr>
+<tr><td width="50%"><img src="images/whiteout.jpg" alt="VEIL with the Whiteout theme: a white can in splintering ice"><br><b>Whiteout</b></td><td width="50%"><img src="images/abyss.jpg" alt="VEIL with the Abyss theme: jellyfish in deep water"><br><b>Abyss</b></td></tr>
+<tr><td width="50%"><img src="images/nocturne.jpg" alt="VEIL with the Nocturne theme: a veil before the moon"><br><b>Nocturne</b></td><td width="50%"><img src="images/midnight-city.jpg" alt="VEIL with the Midnight City theme: a skyline at night"><br><b>Midnight City</b></td></tr>
+<tr><td width="50%"><img src="images/kyoto-rain.jpg" alt="VEIL with the Kyoto Rain theme: a wet street with lanterns"><br><b>Kyoto Rain</b></td><td width="50%"><img src="images/pixel-quest.jpg" alt="VEIL with the Pixel Quest theme: a castle in the clouds"><br><b>Pixel Quest</b></td></tr>
+</table>
+
+Nine of the sixteen themes, drawn by VEIL with sample games and songs. The bar at the bottom is VEIL's own; it is off until
+you turn it on.
+
 ## Install
 
 1. Download [VEIL-Setup-x64.exe](https://github.com/n0zZz/VEIL/releases/download/v0.1.0/VEIL-Setup-x64.exe) and run it. No administrator rights are needed.
@@ -35,3 +47,6 @@ No installation wanted? Extract [VEIL-Portable-x64.zip](https://github.com/n0zZz
 - Hours played come from Steam. Other games are counted from the first time you play them with VEIL running.
 
 This page holds the finished program only, not its source code. Terms of use: [LICENSE.txt](LICENSE.txt).
+
+The photograph in Seraph is by [Marcin Sajur](https://unsplash.com/photos/a-woman-with-dark-wings-painted-behind-her-mZ2yfyR3f9A) (Unsplash
+License), changed for VEIL. The Moon in Nocturne uses maps from NASA's Scientific Visualization Studio; NASA does not endorse VEIL.
