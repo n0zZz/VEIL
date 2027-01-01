@@ -1,8 +1,8 @@
 {
- "version": "0.1.4",
+ "version": "0.1.5",
  "channel": "Stable",
- "url": "https://github.com/n0zZz/VEIL/releases/download/v0.1.4/VEIL-Setup-x64.exe",
- "sha256": "f1cb77287d23a00d793371287a5485047df32d757d36f2b5b570fa36a5b29f87",
- "size": 6498855,
- "notes": "https://github.com/n0zZz/VEIL/releases/tag/v0.1.4"
+ "url": "https://github.com/n0zZz/VEIL/releases/download/v0.1.5/VEIL-Setup-x64.exe",
+ "sha256": "b1a4133088ac118d2cfad9a06527e79cf3f8cd09c4d1a07db0fca0df7dc0c5ac",
+ "size": 6521111,
+ "notes": "https://github.com/n0zZz/VEIL/releases/tag/v0.1.5"
 }
